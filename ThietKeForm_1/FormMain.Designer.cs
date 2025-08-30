@@ -45,7 +45,7 @@
             this.hỌTênSinhViênToolStripMenuItem});
             this.menuStrip1.Location = new System.Drawing.Point(0, 0);
             this.menuStrip1.Name = "menuStrip1";
-            this.menuStrip1.Size = new System.Drawing.Size(800, 28);
+            this.menuStrip1.Size = new System.Drawing.Size(800, 30);
             this.menuStrip1.TabIndex = 0;
             this.menuStrip1.Text = "menuStrip1";
             // 
@@ -57,8 +57,8 @@
             this.bài3ToolStripMenuItem,
             this.bai4ToolStripMenuItem});
             this.hỌTênSinhViênToolStripMenuItem.Name = "hỌTênSinhViênToolStripMenuItem";
-            this.hỌTênSinhViênToolStripMenuItem.Size = new System.Drawing.Size(238, 24);
-            this.hỌTênSinhViênToolStripMenuItem.Text = "2312771_NguyenHuynhNhatTien";
+            this.hỌTênSinhViênToolStripMenuItem.Size = new System.Drawing.Size(131, 26);
+            this.hỌTênSinhViênToolStripMenuItem.Text = "HuynhTrungKien";
             // 
             // bài1ToolStripMenuItem
             // 
